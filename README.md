@@ -1,38 +1,107 @@
 <h1 align="center">Hi 👋, I'm Menelisi Maseko</h1>
-<h3 align="center">BSc Information Technology (Software Engineering) Graduate | Android & Web Developer | Firebase Enthusiast 📍 South Africa</h3>
+<h3 align="center">BSc Information Technology (Software Engineering) Graduate | Network Operations & Security Intern | Android & Web Developer | Firebase Enthusiast 📍 South Africa</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=menelisimaseko&label=Profile%20views&color=0e75b6&style=flat" alt="menelisimaseko" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=menelisimaseko" alt="menelisimaseko" /></a> </p>
+- 🏢 I’m currently a **Network Operations & Security Intern (IP Core)** at **Sentech SOC Ltd**
 
-- 🔭 I’m currently working on [Student Business Hub Mobile Application An Android app that allows student entrepreneurs to register, manage their businesses, and advertise on a central platform using Firebase.](Coming Soon)
+- 🔭 I’m currently working on **AgriGuide**, a Java Android app for agricultural learning, crop diagnosis and farm management
 
-- 🌱 I’m currently learning **I’m currently learning**
+- 🌱 I’m currently learning **Linux Essentials and CCNA**
 
-- 👯 I’m looking to collaborate on **Android & Web Development Projects Especially projects using Firebase, Kotlin, PHP, and MySQL**
+- 👯 I’m looking to collaborate on **Android & Web Development Projects, especially projects using Firebase, Kotlin, PHP, and MySQL**
 
 - 🤝 I’m looking for help with **Scaling Firebase Apps & Advanced Security Rules**
 
-- 👨‍💻 All of my projects are available at [https://www.tlcon.co.za/ https://christchurchnokuphila.co.za/ https://greatkingministries.co.za/ https://thabisomngadifoundation.co.za/](https://www.tlcon.co.za/ https://christchurchnokuphila.co.za/ https://greatkingministries.co.za/ https://thabisomngadifoundation.co.za/)
+- 💬 Ask me about **Android Studio & Firebase, Web Development (PHP, JavaScript, Bootstrap), Database Design (MySQL, SQL Server), Final-year IT projects & system analysis**
 
-- 💬 Ask me about **Android Studio & Firebase Web Development (PHP, JavaScript, Bootstrap) Database Design (MySQL, SQL Server) Final-year IT projects & system analysis**
+- 📫 How to reach me **menelisimaseko9@gmail.com**
 
-- 📫 How to reach me **menelisimaseko9@gmail.com, +27 72 760 0495**
-
-- 📄 Know about my experiences [https://www.linkedin.com/in/menelisi-maseko-33b3752ba/](https://www.linkedin.com/in/menelisi-maseko-33b3752ba/)
+- 📄 Know about my experiences [LinkedIn](https://www.linkedin.com/in/menelisi-maseko-33b3752ba/)
 
 - ⚡ Fun fact **I was a Deputy Head Boy, a Chess Colours holder, and I still love solving problems — in code and in life 😄**
 
+---
+
+## 🚀 Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| **AgriGuide** *(in progress)* | Agricultural learning, image-based crop diagnosis and farm management | Java, Android Studio, Firebase |
+| **Network Knowledge, Handover & Design Management System** *(in progress)* | Asset register, drawing revision control, change requests and handovers, with Android and web versions | Android, Firebase, PHP, MySQL |
+| **Smart Logistics Fleet Platform** *(academic)* | Secure TCP/TLS communication, dashboard, automated alerts and remote operations | Python, Flask |
+| **Cisco Packet Tracer Lab** | Network topology lab using equivalent device substitutes | Cisco Packet Tracer |
+| **Student Business Hub** *(coming soon)* | Lets student entrepreneurs register, manage and advertise their businesses | Android, Firebase |
+
+## 🌐 Live Websites
+
+- [TLCON](https://www.tlcon.co.za/)
+- [Christ Church Nokuphila](https://christchurchnokuphila.co.za/)
+- [Great King Ministries](https://greatkingministries.co.za/)
+- [Thabiso Mngadi Foundation](https://thabisomngadifoundation.co.za/)
+
+## 💼 Experience
+
+**Network Operations & Security Intern (IP Core)**, Sentech SOC Ltd *(February 2026 – Present)*
+- Network security, monitoring and troubleshooting
+- Change management, maintenance windows and network documentation
+
+**Freelance Full-Stack Web Developer** *(January 2025 – Present)*
+- Full-stack websites for construction, church, ministry and foundation clients, including an admin panel
+
+**Apprentice (Paid Volunteer)**, Christ Church Midrand *(January 2025)*
+- Event coordination, database management, media team leadership and group facilitation
+
+## 🎓 Education
+
+**BSc Information Technology**, Eduvos (2025)
+- Distinctions in all three years
+- Project leader on Research Methodology and Final Year Mobile Development projects; class representative for multiple years
+
+**National Senior Certificate**, Highveld Park High School (2021)
+- Deputy Head Boy, Top 10 achiever (2020 and 2021), Full Colours for Leadership
+
+## 📜 Certifications & Training
+
+- AFRINIC: Internet Number Resources & IPv6 Fundamentals (2026)
+- Nokia Safety Certification (2026)
+- NetBrain Network Automation Fundamentals (NetBrain University)
+- Change Management & Network Operations Training (Sentech SOC Ltd)
+- Linux Essentials *(in progress)*
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/menelisi maseko" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="menelisi maseko" height="30" width="40" /></a>
-<a href="https://fb.com/menelisi maseko" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="menelisi maseko" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/menelisi-maseko-33b3752ba/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
 <a href="https://instagram.com/menelisithepoet" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="menelisithepoet" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> </p>
+<p align="left">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" alt="android" title="android" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" title="java" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="kotlin" title="kotlin" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" title="python" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="flask" title="flask" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" title="php" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" title="javascript" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="html5" title="html5" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="css3" title="css3" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="bootstrap" title="bootstrap" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" title="cplusplus" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="flutter" title="flutter" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg" alt="firebase" title="firebase" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="mysql" title="mysql" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="microsoftsqlserver" title="microsoftsqlserver" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="mongodb" title="mongodb" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" title="oracle" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" title="linux" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="figma" title="figma" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="postman" title="postman" width="40" height="40"/>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=menelisimaseko&show_icons=true&locale=en&layout=compact" alt="menelisimaseko" /></p>
+**Networking & Systems:** Cisco networking and firewalls • VPN • TCP/IP, IPv4 & IPv6 • Network monitoring • Windows Server (AD DS, DNS, DHCP, GPO) • Linux
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=menelisimaseko&show_icons=true&locale=en" alt="menelisimaseko" /></p>
+## 📊 GitHub Stats
+
+<p><img src="https://github-readme-stats.vercel.app/api?username=menelisimaseko&show_icons=true&locale=en" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=menelisimaseko&locale=en&layout=compact" alt="Top languages" /></p>
